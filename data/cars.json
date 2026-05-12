@@ -1,0 +1,232 @@
+[
+  {
+    "name": "Family Car",
+    "brand": "Toyota",
+    "brandFact": "Toyota makes many everyday cars for families.",
+    "type": "Everyday Vehicle",
+    "emoji": "\ud83d\ude97",
+    "color": "Blue",
+    "sound": "Vroom vroom",
+    "catchphrase": "Beep beep, family trip.",
+    "fact": "A family car helps people go to school, stores, parks, and home.",
+    "clue": "Which vehicle helps families go places?",
+    "parts": [
+      {
+        "name": "Engine",
+        "emoji": "\ud83d\udd27",
+        "detail": "The engine helps the car move.",
+        "kidLine": "The engine makes the car go."
+      },
+      {
+        "name": "Wheels",
+        "emoji": "\u2699\ufe0f",
+        "detail": "Wheels help the car roll.",
+        "kidLine": "Round and round go the wheels."
+      },
+      {
+        "name": "Brakes",
+        "emoji": "\ud83d\uded1",
+        "detail": "Brakes help the car stop.",
+        "kidLine": "Stop safely."
+      },
+      {
+        "name": "Seat Belt",
+        "emoji": "\ud83e\ude91",
+        "detail": "A seat belt helps keep people safe.",
+        "kidLine": "Click, buckle, safe ride."
+      }
+    ]
+  },
+  {
+    "name": "Electric Car",
+    "brand": "Tesla",
+    "brandFact": "Tesla makes electric cars that use a battery.",
+    "type": "Electric Vehicle",
+    "emoji": "\ud83d\ude98",
+    "color": "White",
+    "sound": "Whoosh",
+    "catchphrase": "Quiet car, whoosh whoosh.",
+    "fact": "An electric car uses a big battery to move.",
+    "clue": "Which car uses a battery?",
+    "parts": [
+      {
+        "name": "Battery",
+        "emoji": "\ud83d\udd0b",
+        "detail": "The battery stores power.",
+        "kidLine": "Battery power."
+      },
+      {
+        "name": "Motor",
+        "emoji": "\u26a1",
+        "detail": "The motor turns the wheels.",
+        "kidLine": "Smooth electric ride."
+      },
+      {
+        "name": "Charge Port",
+        "emoji": "\ud83d\udd0c",
+        "detail": "The charge port plugs in the car.",
+        "kidLine": "Plug in with a grown-up."
+      }
+    ]
+  },
+  {
+    "name": "Pickup Truck",
+    "brand": "Ford",
+    "brandFact": "Ford makes trucks that carry tools and heavy things.",
+    "type": "Work Vehicle",
+    "emoji": "\ud83d\udefb",
+    "color": "Gray",
+    "sound": "Rrrr rrrr",
+    "catchphrase": "Big truck, strong truck.",
+    "fact": "A pickup truck can carry tools and heavy items in the back.",
+    "clue": "Which vehicle carries tools in the back?",
+    "parts": [
+      {
+        "name": "Truck Bed",
+        "emoji": "\ud83d\udce6",
+        "detail": "The truck bed carries big things.",
+        "kidLine": "Load it up."
+      },
+      {
+        "name": "Big Tires",
+        "emoji": "\u2699\ufe0f",
+        "detail": "Big tires help the truck roll.",
+        "kidLine": "Big tires roll strong."
+      },
+      {
+        "name": "Tailgate",
+        "emoji": "\ud83d\udeaa",
+        "detail": "The tailgate opens at the back.",
+        "kidLine": "Open and close."
+      }
+    ]
+  },
+  {
+    "name": "Race Car",
+    "brand": "Ferrari",
+    "brandFact": "Ferrari is known for fast race cars.",
+    "type": "Fast Vehicle",
+    "emoji": "\ud83c\udfce\ufe0f",
+    "color": "Red",
+    "sound": "Zoom zoom",
+    "catchphrase": "Zoom zoom, speedy car.",
+    "fact": "A race car is made to go fast on a track.",
+    "clue": "Which vehicle goes fast on a race track?",
+    "parts": [
+      {
+        "name": "Spoiler",
+        "emoji": "\ud83e\udebd",
+        "detail": "A spoiler helps the car stay steady.",
+        "kidLine": "Stay steady."
+      },
+      {
+        "name": "Racing Tires",
+        "emoji": "\u2699\ufe0f",
+        "detail": "Racing tires help grip the road.",
+        "kidLine": "Sticky tires."
+      },
+      {
+        "name": "Helmet",
+        "emoji": "\u26d1\ufe0f",
+        "detail": "The driver wears a helmet.",
+        "kidLine": "Helmet on."
+      }
+    ]
+  },
+  {
+    "name": "Police Car",
+    "brand": "Dodge",
+    "brandFact": "Some police departments use Dodge vehicles.",
+    "type": "Helper Vehicle",
+    "emoji": "\ud83d\ude93",
+    "color": "Blue",
+    "sound": "Woo woo",
+    "catchphrase": "Woo woo, helpers coming.",
+    "fact": "A police car helps officers keep people safe.",
+    "clue": "Which vehicle helps police officers?",
+    "parts": [
+      {
+        "name": "Siren",
+        "emoji": "\ud83d\udce3",
+        "detail": "A siren tells people the police car is coming.",
+        "kidLine": "Woo woo."
+      },
+      {
+        "name": "Light Bar",
+        "emoji": "\ud83d\udea8",
+        "detail": "The light bar flashes bright lights.",
+        "kidLine": "Flash flash."
+      },
+      {
+        "name": "Radio",
+        "emoji": "\ud83d\udcfb",
+        "detail": "A radio helps officers talk.",
+        "kidLine": "Helper talk."
+      }
+    ]
+  },
+  {
+    "name": "Fire Truck",
+    "brand": "Pierce",
+    "brandFact": "Pierce makes many fire trucks.",
+    "type": "Rescue Vehicle",
+    "emoji": "\ud83d\ude92",
+    "color": "Red",
+    "sound": "Wee oo wee oo",
+    "catchphrase": "Wee oo, water crew.",
+    "fact": "A fire truck carries firefighters, ladders, and water.",
+    "clue": "Which vehicle helps firefighters?",
+    "parts": [
+      {
+        "name": "Ladder",
+        "emoji": "\ud83e\ude9c",
+        "detail": "A ladder helps firefighters reach high places.",
+        "kidLine": "Up goes the ladder."
+      },
+      {
+        "name": "Hose",
+        "emoji": "\ud83d\udca6",
+        "detail": "A hose sprays water.",
+        "kidLine": "Splash splash."
+      },
+      {
+        "name": "Water Tank",
+        "emoji": "\ud83d\udca7",
+        "detail": "The water tank carries water.",
+        "kidLine": "Water rides inside."
+      }
+    ]
+  },
+  {
+    "name": "School Bus",
+    "brand": "Blue Bird",
+    "brandFact": "Blue Bird makes school buses.",
+    "type": "Big Vehicle",
+    "emoji": "\ud83d\ude8c",
+    "color": "Yellow",
+    "sound": "Rumble rumble",
+    "catchphrase": "Rumble rumble, school time.",
+    "fact": "A school bus carries children safely.",
+    "clue": "Which yellow vehicle takes children to school?",
+    "parts": [
+      {
+        "name": "Stop Sign",
+        "emoji": "\ud83d\uded1",
+        "detail": "The stop sign tells cars to stop.",
+        "kidLine": "Stop means wait."
+      },
+      {
+        "name": "Big Door",
+        "emoji": "\ud83d\udeaa",
+        "detail": "The big door lets children get on and off.",
+        "kidLine": "One step."
+      },
+      {
+        "name": "Many Seats",
+        "emoji": "\ud83e\ude91",
+        "detail": "Many seats let many children ride.",
+        "kidLine": "Sit safely."
+      }
+    ]
+  }
+]

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Car Learning Garage</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <header class="top-actions">
+      <button id="voiceToggle" class="pill-button voice-button" type="button">🔊 Voice On</button>
+      <button id="parentButton" class="pill-button parent-button" type="button">⭐ Parents</button>
+    </header>
+
+    <main>
+      <section id="homePanel" class="screen active-screen">
+        <div class="hero-banner">
+          <div class="happy-sun">☀️</div>
+
+          <div class="title-cloud">
+            <div class="title-car">🚗</div>
+            <p class="eyebrow">Little Driver</p>
+            <h1>Car Learning Garage</h1>
+            <p>Learn • Play • Explore • Vroom Vroom</p>
+          </div>
+
+          <div class="speech-bubble">
+            <strong>Hi friend!</strong>
+            <span>Let’s learn about cars!</span>
+          </div>
+
+          <div class="mascot-car" aria-hidden="true">🚗</div>
+        </div>
+
+        <section class="main-card-row">
+          <button class="feature-card yellow-card" data-screen="vehicles">
+            <span class="card-icon">🚒</span>
+            <span class="card-title">Vehicles</span>
+            <span class="card-subtitle">Cool cars!</span>
+            <span class="play-dot">▶</span>
+          </button>
+
+          <button class="feature-card green-card" data-screen="brands">
+            <span class="card-icon">🏎️</span>
+            <span class="card-title">Brands</span>
+            <span class="card-subtitle">Car names!</span>
+            <span class="play-dot">▶</span>
+          </button>
+
+          <button class="feature-card blue-card" data-screen="parts">
+            <span class="card-icon">🔧</span>
+            <span class="card-title">Parts</span>
+            <span class="card-subtitle">How cars work!</span>
+            <span class="play-dot">▶</span>
+          </button>
+
+          <button class="feature-card purple-card" data-screen="colors">
+            <span class="card-icon">🎨</span>
+            <span class="card-title">Colors</span>
+            <span class="card-subtitle">Color match!</span>
+            <span class="play-dot">▶</span>
+          </button>
+
+          <button class="feature-card pink-card" data-screen="sounds">
+            <span class="card-icon">📣</span>
+            <span class="card-title">Sounds</span>
+            <span class="card-subtitle">Fun sounds!</span>
+            <span class="play-dot">▶</span>
+          </button>
+        </section>
+
+        <section class="games-and-score">
+          <div class="games-panel">
+            <h2>⭐ Play Games! ⭐</h2>
+
+            <div class="game-card-row">
+              <button class="mini-game-card" data-screen="memory">
+                <span class="mini-icon">🧠</span>
+                <strong>Memory Match</strong>
+                <span>Find matching cars!</span>
+              </button>
+
+              <button class="mini-game-card" data-screen="find">
+                <span class="mini-icon">🔍</span>
+                <strong>Spot the Car</strong>
+                <span>Find the right one!</span>
+              </button>
+
+              <button class="mini-game-card" data-screen="game">
+                <span class="mini-icon">🧩</span>
+                <strong>Car Clues</strong>
+                <span>Listen and pick!</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="score-panel-home">
+            <h2>My Score</h2>
+            <div class="score-badge">
+              <span>⭐</span>
+              <strong id="homeScore">0</strong>
+            </div>
+            <p>Best Score: <strong id="homeBestScore">0</strong></p>
+            <button class="scoreboard-button" data-screen="score">🏆 Scoreboard</button>
+          </div>
+        </section>
+      </section>
+
+      <section id="vehiclesPanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Vehicles</h2>
+        </div>
+
+        <div class="vehicle-spotlight">
+          <div id="vehicleEmoji" class="big-vehicle">🚗</div>
+          <div class="vehicle-text">
+            <p id="vehicleBrand" class="brand-pill">Toyota</p>
+            <h3 id="vehicleName">Family Car</h3>
+            <p id="vehicleFact">A family car helps people go from one place to another.</p>
+            <p id="vehicleCatchphrase" class="fun-line">Beep beep, family trip.</p>
+            <button id="sayButton" class="big-primary">🔊 Say It</button>
+          </div>
+        </div>
+
+        <div class="control-row">
+          <button id="backButton">Back</button>
+          <button id="nextButton">Next</button>
+        </div>
+
+        <div id="vehicleGrid" class="simple-grid"></div>
+      </section>
+
+      <section id="brandsPanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Brands</h2>
+        </div>
+        <p class="simple-instruction">Tap a brand to hear a fun fact.</p>
+        <div id="brandGrid" class="simple-grid"></div>
+      </section>
+
+      <section id="partsPanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Car Parts</h2>
+        </div>
+        <p class="simple-instruction">Tap a part to learn how cars work.</p>
+        <div id="partsGrid" class="simple-grid"></div>
+      </section>
+
+      <section id="colorsPanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Colors</h2>
+        </div>
+        <h3 id="colorQuestion" class="game-question">Which car is red?</h3>
+        <div id="colorGrid" class="simple-grid"></div>
+        <p id="colorMessage" class="message"></p>
+        <button id="newColorQuestion" class="big-primary centered">New Color</button>
+      </section>
+
+      <section id="soundsPanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Sounds</h2>
+        </div>
+        <p class="simple-instruction">Tap a vehicle to hear its sound.</p>
+        <div id="soundGrid" class="simple-grid"></div>
+      </section>
+
+      <section id="findPanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Spot the Car</h2>
+        </div>
+        <h3 id="findQuestion" class="game-question">Can you find the fire truck?</h3>
+        <div id="findGrid" class="simple-grid"></div>
+        <p id="findMessage" class="message"></p>
+        <button id="newFindQuestion" class="big-primary centered">New Question</button>
+      </section>
+
+      <section id="memoryPanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Memory Match</h2>
+        </div>
+        <p class="simple-instruction">Tap two cards. Find the matching cars!</p>
+        <div id="memoryGrid" class="memory-grid"></div>
+        <p id="memoryMessage" class="message"></p>
+        <button id="newMemoryGame" class="big-primary centered">New Memory Game</button>
+      </section>
+
+      <section id="gamePanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Car Clues</h2>
+        </div>
+
+        <div class="round-strip">
+          <div><span>Round</span><strong id="gameRound">1 / 5</strong></div>
+          <div><span>Score</span><strong id="liveScore">0</strong></div>
+        </div>
+
+        <button id="playClueButton" class="big-primary centered">🔊 Play Clue</button>
+        <h3 id="gameQuestion" class="game-question">Which vehicle helps firefighters?</h3>
+        <div id="gameGrid" class="simple-grid"></div>
+        <p id="gameMessage" class="message"></p>
+        <button id="nextGameQuestion" class="big-primary centered">Next Round</button>
+      </section>
+
+      <section id="scorePanel" class="screen">
+        <div class="section-header">
+          <button class="back-home">← Home</button>
+          <h2>Scoreboard</h2>
+        </div>
+
+        <div class="score-card-large">
+          <span class="score-star">⭐</span>
+          <strong id="finalScore">0</strong>
+          <p id="scoreMessage">Play games to earn stars.</p>
+        </div>
+
+        <div id="scoreStars" class="star-row"></div>
+
+        <div class="score-stats">
+          <div><span>Correct</span><strong id="correctCount">0</strong></div>
+          <div><span>Tries</span><strong id="totalTries">0</strong></div>
+          <div><span>Best</span><strong id="bestScore">0</strong></div>
+        </div>
+
+        <button id="resetScoreButton" class="big-primary centered">Reset Score</button>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button data-screen="home">🏠 Home</button>
+      <button data-screen="vehicles">🚙 Garage</button>
+      <button data-screen="score">🏆 Rewards</button>
+      <button data-screen="parts">⚙️ Parts</button>
+    </nav>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
